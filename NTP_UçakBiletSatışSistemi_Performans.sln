@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NTP_UçakBiletSatışSistemi_Performans", "NTP_UçakBiletSatışSistemi_Performans\NTP_UçakBiletSatışSistemi_Performans.csproj", "{0A694EFE-54AE-4ABF-8523-ED7FB376CE55}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SetupProjesi", "SetupProjesi\SetupProjesi.vdproj", "{DC631332-A478-1230-710E-E3D45475E599}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0A694EFE-54AE-4ABF-8523-ED7FB376CE55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A694EFE-54AE-4ABF-8523-ED7FB376CE55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A694EFE-54AE-4ABF-8523-ED7FB376CE55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A694EFE-54AE-4ABF-8523-ED7FB376CE55}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC631332-A478-1230-710E-E3D45475E599}.Debug|Any CPU.ActiveCfg = Debug
+		{DC631332-A478-1230-710E-E3D45475E599}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {63A957F7-E274-40B6-A54B-9448B87BDD25}
+	EndGlobalSection
+EndGlobal

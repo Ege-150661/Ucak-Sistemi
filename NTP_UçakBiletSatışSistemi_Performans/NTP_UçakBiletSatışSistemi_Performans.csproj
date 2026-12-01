@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{0A694EFE-54AE-4ABF-8523-ED7FB376CE55}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>NTP_UçakBiletSatışSistemi_Performans</RootNamespace>
+    <AssemblyName>NTP_UçakBiletSatışSistemi_Performans</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAnaSayfa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAnaSayfa.Designer.cs">
+      <DependentUpon>frmAnaSayfa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_listele.Designer.cs">
+      <DependentUpon>M_listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Ekle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Ekle.Designer.cs">
+      <DependentUpon>M_Musteri_Ekle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Guncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Guncelle.Designer.cs">
+      <DependentUpon>M_Musteri_Guncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Listele.Designer.cs">
+      <DependentUpon>M_Musteri_Listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="M_Musteri_Sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="M_Musteri_Sil.Designer.cs">
+      <DependentUpon>M_Musteri_Sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UM_Menu_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UM_Menu_Ara.Designer.cs">
+      <DependentUpon>UM_Menu_Ara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UM_Menu_Ekle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UM_Menu_Ekle.Designer.cs">
+      <DependentUpon>UM_Menu_Ekle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UM_Menu_Guncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UM_Menu_Guncelle.Designer.cs">
+      <DependentUpon>UM_Menu_Guncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UM_Menu_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UM_Menu_Listele.Designer.cs">
+      <DependentUpon>UM_Menu_Listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UM_Menu_Sil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UM_Menu_Sil.Designer.cs">
+      <DependentUpon>UM_Menu_Sil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UM_Ucak_Modeli_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UM_Ucak_Modeli_Ara.Designer.cs">
+      <DependentUpon>UM_Ucak_Modeli_Ara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UM_Ucak_Modelleri_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UM_Ucak_Modelleri_Listele.Designer.cs">
+      <DependentUpon>UM_Ucak_Modelleri_Listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UY_Sefer_Listele.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UY_Sefer_Listele.Designer.cs">
+      <DependentUpon>UY_Sefer_Listele.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UY_Ucus_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UY_Ucus_Ara.Designer.cs">
+      <DependentUpon>UY_Ucus_Ara.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UY_Ucus_Ekle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UY_Ucus_Ekle.Designer.cs">
+      <DependentUpon>UY_Ucus_Ekle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UY_Ucus_Guncelle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UY_Ucus_Guncelle.Designer.cs">
+      <DependentUpon>UY_Ucus_Guncelle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UY_Ucus_İptali.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UY_Ucus_İptali.Designer.cs">
+      <DependentUpon>UY_Ucus_İptali.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAnaSayfa.resx">
+      <DependentUpon>frmAnaSayfa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_listele.resx">
+      <DependentUpon>M_listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Ekle.resx">
+      <DependentUpon>M_Musteri_Ekle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Guncelle.resx">
+      <DependentUpon>M_Musteri_Guncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Listele.resx">
+      <DependentUpon>M_Musteri_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="M_Musteri_Sil.resx">
+      <DependentUpon>M_Musteri_Sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="UM_Menu_Ara.resx">
+      <DependentUpon>UM_Menu_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UM_Menu_Ekle.resx">
+      <DependentUpon>UM_Menu_Ekle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UM_Menu_Guncelle.resx">
+      <DependentUpon>UM_Menu_Guncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UM_Menu_Listele.resx">
+      <DependentUpon>UM_Menu_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UM_Menu_Sil.resx">
+      <DependentUpon>UM_Menu_Sil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UM_Ucak_Modeli_Ara.resx">
+      <DependentUpon>UM_Ucak_Modeli_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UM_Ucak_Modelleri_Listele.resx">
+      <DependentUpon>UM_Ucak_Modelleri_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UY_Sefer_Listele.resx">
+      <DependentUpon>UY_Sefer_Listele.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UY_Ucus_Ara.resx">
+      <DependentUpon>UY_Ucus_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UY_Ucus_Ekle.resx">
+      <DependentUpon>UY_Ucus_Ekle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UY_Ucus_Guncelle.resx">
+      <DependentUpon>UY_Ucus_Guncelle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UY_Ucus_İptali.resx">
+      <DependentUpon>UY_Ucus_İptali.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
